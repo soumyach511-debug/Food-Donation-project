@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/data.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/admincontrolcentre.tsx","./src/components/controlcentremap.tsx","./src/components/herosection.tsx","./src/context/rescuecontext.tsx","./src/data/rescueseed.ts","./src/lib/rescueengine.ts","./src/lib/rescuetransitions.ts","./src/lib/supabase.ts"],"version":"5.7.3"}
